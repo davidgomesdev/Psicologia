@@ -1,5 +1,5 @@
 ---
-title: Memória
+title: Tipos de Memória
 tags:
   - manual-psicologia
   - wip
@@ -27,5 +27,3 @@ Por exemplo: quando voltámos para casa do trabalho e sabemos o trajeto de volta
 ### Explícita (declarativa)
 
 A memória que usamos quando nos tentamos recordar de algo: pessoas, acontecimentos, conceitos...
-	- possui uma capacidade enorme, mas recuperá-la às vezes pode não ser tão fácil
-

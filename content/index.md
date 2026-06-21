@@ -2,7 +2,6 @@
 title: Psicologia
 tags: []
 ---
-
 Notas pessoais do que vou aprendendo sobre psicologia.
 
 ## Áreas
