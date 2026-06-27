@@ -4,9 +4,10 @@ tags:
 title: Estilos de Vinculação
 referências: TODO
 ---
+
 ## Teoria da vinculação
 
-A teoria da vinculação diz-nos que todos nós temos a necessidade de nos vincularmos a uma base segura, que nos forneça carinho, afeto, e que acolha as nossas emoções. Esta vinculação começa em criança, geralmente pelos pais, no entanto já foi demonstrado que é possível acontecer também até com objetos. * **REFERIR** estudo dos macacos com bonecos feitos de arames (com comida) e almofadados (sem comida).
+A teoria da vinculação diz-nos que todos nós temos a necessidade de nos vincularmos a uma base segura, que nos forneça carinho, afeto, e que acolha as nossas emoções. Esta vinculação começa em criança, geralmente pelos pais, no entanto já foi demonstrado que é possível acontecer também até com objetos. \* **REFERIR** estudo dos macacos com bonecos feitos de arames (com comida) e almofadados (sem comida).
 
 Quando este é fornecido de forma consistente pela sua base segura (por exemplo, a mãe), permite-nos desenvolver um estilo de vinculação segura, caso contrário, poderá ser desenvolvido um estilo menos funcional de vinculação.
 

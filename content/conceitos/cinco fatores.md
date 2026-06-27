@@ -4,6 +4,7 @@ tópico: Personalidade
 tags:
   - tbd
 ---
+
 ## Extroversão
 
 ## Amabilidade

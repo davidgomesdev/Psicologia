@@ -1,4 +1,4 @@
-import {QuartzComponent, QuartzComponentConstructor, QuartzComponentProps} from "./types"
+import { QuartzComponent, QuartzComponentConstructor, QuartzComponentProps } from "./types"
 import style from "./styles/footer.scss"
 
 interface Options {
