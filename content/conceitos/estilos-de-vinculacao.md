@@ -16,7 +16,7 @@ O estilo de vinculação desenvolvido em criança, irá influenciar as relaçõe
 
 ### Estilos de vinculação
 
-Existem 3 estilos de vinculação (e um que recentemente foi separado em dois).
+Existem 3 estilos de vinculação (e um que recentemente foi separado em dois). **WIP**: incluir o quarto
 
 #### Seguro
 

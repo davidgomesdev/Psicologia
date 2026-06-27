@@ -14,7 +14,7 @@ Tendem a sofrer as pessoas com:
 | -------------------- | ------------------------------------------------------------------------------------------- |
 | Neuroticismo elevado | Tendem a ser mais sensíveis e lidar de formas menos funcionais com os problemas que surgem. |
 | Baixa extroversão    | Recorrem menos ao apoio social.                                                             |
-|                      |                                                                                             |
+
 
 Já estes fatores servem como proteção ao sofrimento do luto:
 
@@ -24,7 +24,7 @@ Já estes fatores servem como proteção ao sofrimento do luto:
 
 ## Estilo de vinculação
 
-*Ver [[estilos de vinculação]].*
+*Ver [[estilos-de-vinculacao]].*
 
 As pessoas com estilo de vinculação insegura têm dificuldade a lidar com o luto, dado que tendem a ruminar procurando um significado para o término e querendo retomar a relação (mesmo que esta não tivesse sido agradável). É muito comum procurarem rapidamente uma nova relação, abdicando dos critérios que teriam na procura de uma relação, podendo levar a uma relação disfuncional.
 
